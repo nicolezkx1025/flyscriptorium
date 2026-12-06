@@ -2,6 +2,10 @@
 
 # Before the Threshold
 
+> Editorial note (2026-12-07): the Chinese reading edition has been rewritten after the recorded selection for natural Chinese prose. This English text retains the original selected version; it is not a sentence-by-sentence translation of the revised Chinese. No candidates or vote counts were changed.
+
+
+
 > AI-prewritten passages were selected by one actual run of the original 139,255-unit statistical surrogate. The units did not generate sentences; this is neither measured fly wiring nor a biological recording. Narrator and scenes are literary constructions; mechanisms reflect code, not measured subjective experience. English translates the selected Chinese path, not a second neural run.
 
 At two in the morning, the recorder crossed out “What does it want to say?” and wrote “Which units spiked this time?” A light remained on outside the window. There was no night inside the screen: only initial states, input and time advancing one step at a time.

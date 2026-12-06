@@ -20,6 +20,10 @@ This uses the existing typewriter renderer with newly created synthetic text, no
 
 ## Read a short chapter: Before the Threshold
 
+> Editorial note (2026-12-07): the Chinese reading edition has been rewritten after the recorded selection for natural Chinese prose. This English text retains the original selected version; it is not a sentence-by-sentence translation of the revised Chinese. No candidates or vote counts were changed.
+
+
+
 **Disclosure: AI prewrote the passages; the original statistical-surrogate spiking network actually selected this path. This is a literary demonstration, not fly neurons composing language or evidence of neuronal consciousness.**
 
 At two in the morning, the recorder crossed out “What does it want to say?” and wrote “Which units spiked this time?” A light remained on outside the window. There was no night inside the screen: only initial states, input and time advancing one step at a time.
