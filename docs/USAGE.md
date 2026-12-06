@@ -1,4 +1,14 @@
-> Public documentation preview / 公开文档预览：工程源码与创意原文尚未导入；历史状态与测试保留原日期。
+[English](USAGE.md) | [简体中文](USAGE.zh-CN.md)
+
+# Current starter / 当前起始版
+
+Run `python -m pip install -e ".[dev,render]"`, then `python -m examples.quickstart --render` and `python -m pytest -q`. No original novel, biological dataset or FFmpeg is required. / 当前可直接运行合成演示，完整艺术版资源未分发。
+
+See [step-by-step README](../README.md).
+
+## Historical full-artwork workflow / 历史完整工程流程（需要未分发资源）
+
+> Public starter / 公开起始版：已提供核心代码和合成演示，原小说及生物数据未分发；历史测试保留原日期。
 
 [English](USAGE.md) | [简体中文](USAGE.zh-CN.md) · [功能索引 / Docs index](INDEX.md)
 

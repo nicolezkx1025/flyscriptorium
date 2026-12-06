@@ -1,0 +1,39 @@
+{
+  "source_dirty": true,
+  "source_files_sha256": {
+    "fly\\__init__.py": "c47a149f43f10fd58ccc355eee4dfabe305d5b4fdc96051015883009511f1427",
+    "fly\\book.py": "3fdf9d853045debb451b0f468f8c0b01b17136f9d0e350b1c47262f13769ca5a",
+    "fly\\cli.py": "70fd9b77457a3e81a2176bc12802f0837e0a45bf1999ef760b77e33bb371daf2",
+    "fly\\decide.py": "a78c8bb9affd6c4279a188197de94397faf49d1705251236a1e772cbb0c728a8",
+    "fly\\encode.py": "adbce33d9f082d8f4fb4f63f65183f3a2049b8e3971555c3591dba81557c90ab",
+    "fly\\network.py": "d5f552efe0e77dabc741a91afc39c702dde866f35101a96399644afc8d4ec75e",
+    "fly\\sim.py": "26b5fce65d4e2dda7cda7c0fffc0d20ef6b9abfad1d4a053c624d2cbbe5499c4",
+    "fly\\story.py": "fc7a8d7e6c89920efe54f13b49ff8c0587218da0ccd0e4cee58acf5c9c733304",
+    "examples\\__init__.py": "1a50000c88c8ef71e79809a533fd5ea235045a51816d28314cd8ad885d935f41",
+    "examples\\quickstart.py": "220013e9eded7a03ad10c4157d54070539f95ef889e1f1bf2c6014c0989b42a3",
+    "examples\\visualize.py": "dfcbf5d1075829a9394b8301afc181b1c24295c1ff8ced6b200069b8486d1181",
+    "render\\__init__.py": "cf2cf58b4c44ba84ff1746323c8ccada58a902f60910fbbcb4cf9510d6fdddbf",
+    "render\\typewriter.py": "ce518ea2c2ae925d5102d4e12c5a9b5d03bc733a2f08eeb9ab8519a54eb880ee"
+  },
+  "synthetic_demo": true,
+  "not_a_real_connectome": true,
+  "seed": 7,
+  "neurons": 4096,
+  "background_edges": 16384,
+  "structured_edges": 33408,
+  "counts": [
+    737,
+    0,
+    0
+  ],
+  "winner": "a",
+  "rates_hz": [
+    230.3125,
+    0.0,
+    0.0
+  ],
+  "python": "3.14.2",
+  "numpy": "2.5.5",
+  "source_revision": "7147668c3d43c07a0cfaee43c9652440e380b9d1",
+  "elapsed_seconds": 0.137
+}

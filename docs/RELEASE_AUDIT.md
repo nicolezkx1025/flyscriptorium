@@ -1,4 +1,4 @@
-> Public documentation preview / 公开文档预览：工程源码与创意原文尚未导入；历史状态与测试保留原日期。
+> Public starter / 公开起始版：已提供核心代码和合成演示，原小说及生物数据未分发；历史测试保留原日期。
 
 [English](RELEASE_AUDIT.md) | [简体中文](RELEASE_AUDIT.zh-CN.md) · [功能索引 / Docs index](INDEX.md)
 
@@ -52,3 +52,7 @@ Usage/collaboration documentation now has reciprocal English/Chinese links and a
 ## Naming revision / 作品命名更新 — 2026-12-06
 
 The artwork title is now 微光成书 (A Book from Glimmers); 乘风书阁 remains the project display name. Copies of historical text use the updated title; original archives retain the original wording and artifact names. In the separate, unpublished engineering candidate, naming literals and generated manuscript paths were updated consistently in CLI, rendering, service and tests. No network or decision parameters changed. Local core checks: 7 passed, 8 skipped; Python compilation passed. Full bridge integration was not rerun. / 当前作品名为“微光成书”，项目名为“乘风书阁”。历史文本副本中的名称已按授权统一；原始归档的用词和产物名未改。未公开的工程候选同步更新CLI、渲染、服务与测试中的名称及书稿路径；未改网络或决策参数。基础测试7通过8跳过，编译通过，未重跑完整桥接集成。
+
+## Public starter validation — 2026-12-06
+
+Core fly source, existing mechanical renderer, synthetic examples and targeted tests are now included. Original novel, measured/aggregate biological datasets, service/export fixtures and large film/audio are excluded. Toy seed 7: 4096 units, 16384 background + 33408 structured edges, counts [737,0,0], about 230Hz winner rate (not biologically calibrated). 8 current tests pass; renderer generated GIF/PNG using Pillow 13.0.0, NumPy 2.5.5, Python 3.14.2 on Windows. Earlier 7-pass/8-skip results refer to the previous complete-engineering candidate, not this suite. Current code does not include bridge tests requiring excluded creative fixtures. No full-scale scientific experiment was run.

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated / reproducible artifacts
+out/
+data/net/*.npz
+data/net/*.npz.json
+*.mp4
+*.wav
+*.gif
+
+# Local repositories and tooling
+repos/
+.deliverables/
+.DS_Store
+Thumbs.db
+.env
+
+# Local secrets and packaging
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+build/
+dist/
+*.egg-info/
+
+# Curated demonstration animations
+!assets/demo/*.gif

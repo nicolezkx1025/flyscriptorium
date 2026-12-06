@@ -1,4 +1,4 @@
-> Public documentation preview / 公开文档预览：工程源码与创意原文尚未导入；历史状态与测试保留原日期。
+> Public starter / 公开起始版：已提供核心代码和合成演示，原小说及生物数据未分发；历史测试保留原日期。
 
 [English](PUBLISHING.md) | [简体中文](PUBLISHING.zh-CN.md) · [功能索引 / Docs index](INDEX.md)
 
