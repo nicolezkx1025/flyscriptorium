@@ -1,0 +1,182 @@
+[
+  {
+    "local_id": "GFI-01",
+    "title": "Test deterministic hash encoding on edge-case text",
+    "body": "# Test deterministic hash encoding on edge-case text\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-01\n**Skills:** Python/NumPy · **Estimate:** 2–4h\n\n## Background\n\nfly/encode.py lacks direct contracts.\n\n## Scope\n\nTest empty, ASCII and Chinese text, repeatability with fixed dimension/salt, finite shape/range and identical-string overlap.\n\n## Acceptance criteria\n\nRuns without a network; fixed inputs reproduce arrays; salt is exercised; identical overlap is near 1 within a stated tolerance; do not assert semantic separation.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `core`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-02",
+    "title": "Run all six story DAG validators with one command",
+    "body": "# Run all six story DAG validators with one command\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-02\n**Skills:** Python · **Estimate:** 2–4h\n\n## Background\n\ntests/validate_story.py checks one chapter per call.\n\n## Scope\n\nAdd a command checking ch01–06 with expected chapter numbers, reporting every failure and returning nonzero on failure.\n\n## Acceptance criteria\n\nSix current files pass; a temporary malformed graph fails; original story bytes are never rewritten.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `documentation`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-03",
+    "title": "Test event ordering and chapter-boundary invariants",
+    "body": "# Test event ordering and chapter-boundary invariants\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-03\n**Skills:** Python · **Estimate:** 3–5h\n\n## Background\n\nfly/book.py builds mechanical events without targeted invariant tests.\n\n## Scope\n\nUse a tiny synthetic result matching the existing builder input; test nondecreasing times, event kinds and chapter transitions.\n\n## Acceptance criteria\n\nNo novel excerpts/network/FFmpeg; cover empty text and a line/page boundary; document time units.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `core`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-04",
+    "title": "Cover malformed network persistence input",
+    "body": "# Cover malformed network persistence input\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-04\n**Skills:** NumPy/pytest · **Estimate:** 2–4h\n\n## Background\n\nNetwork.save/load has basic round-trip coverage.\n\n## Scope\n\nTest missing NPZ fields, inconsistent neuron arrays and non-finite weights; characterize existing errors before changes.\n\n## Acceptance criteria\n\nMalformed fixtures fail predictably; valid tiny round trip passes; no pickle-enabled loading or full-size data.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `core`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-05",
+    "title": "Test builder argument validation before allocation",
+    "body": "# Test builder argument validation before allocation\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-05\n**Skills:** pytest · **Estimate:** 2–4h\n\n## Background\n\nbuild checks population minimum, positive edges and within fraction.\n\n## Scope\n\nCover too-small n, zero/negative edges and invalid within; arrange inputs to reach each check.\n\n## Acceptance criteria\n\nValueError explains context before large allocation; derive population minimum from config; never build default network.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `core`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-06",
+    "title": "Test CLI help and argument failures without simulation",
+    "body": "# Test CLI help and argument failures without simulation\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-06\n**Skills:** argparse · **Estimate:** 2–3h\n\n## Background\n\nfly/cli.py has global seed options and three commands.\n\n## Scope\n\nTest main help, missing command and malformed seed; document seed before subcommand.\n\n## Acceptance criteria\n\nExpected SystemExit/messages captured; no cache/out files or network; valid syntax unchanged.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `testing`, `cli`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "cli"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-07",
+    "title": "Specify an experiment manifest with a synthetic example",
+    "body": "# Specify an experiment manifest with a synthetic example\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-07\n**Skills:** JSON · **Estimate:** 3–5h\n\n## Background\n\nOutputs lack a complete portable run manifest.\n\n## Scope\n\nAdd JSON schema and example under docs/schemas for revision, separate network/noise seeds, config, dependencies, hardware, cache/output hashes; no CLI retrofit.\n\n## Acceptance criteria\n\nExample validates with documented command; schema version/seed roles defined; unknown fields explicit; no real usernames or novel excerpts.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `reproducibility`, `documentation`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "reproducibility",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-08",
+    "title": "Document fixed network-cache and seed behavior",
+    "body": "# Document fixed network-cache and seed behavior\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-08\n**Skills:** Code reading · **Estimate:** 2–4h\n\n## Background\n\nload_or_build uses a fixed cache; info can trigger construction.\n\n## Scope\n\nTrace cache hits/misses and document isolation for two seed settings.\n\n## Acceptance criteria\n\nExplain which seed controls cached topology, metadata inspection and safe archiving of generated cache only; no promise that CLI seed always rebuilds topology.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `documentation`, `reproducibility`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "reproducibility"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-09",
+    "title": "Implement decision-margin and entropy helpers with fixtures",
+    "body": "# Implement decision-margin and entropy helpers with fixtures\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-09\n**Skills:** NumPy · **Estimate:** 3–6h\n\n## Background\n\nMetrics need exact definitions before long runs.\n\n## Scope\n\nAdd standalone analysis helpers for normalized top-two count margin and empirical choice entropy in bits; define tie/zero policies.\n\n## Acceptance criteria\n\nCover unanimous/uniform choices, ties, all-zero and invalid/negative counts; units and undefined cases explicit; decision-engine behavior unchanged.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `research`, `analysis`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "analysis"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-10",
+    "title": "Create candidate permutation schedules for two/three options",
+    "body": "# Create candidate permutation schedules for two/three options\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-10\n**Skills:** Python · **Estimate:** 3–5h\n\n## Background\n\nBias studies need identity-preserving permutations.\n\n## Scope\n\nStandalone helper produces every permutation and inverse winner mapping for 2/3 candidates; no simulator integration.\n\n## Acceptance criteria\n\nExactly 2/6 unique permutations; mapping round-trips all winners; unsupported counts fail clearly; docs do not claim a bias experiment is completed.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `research`, `testing`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "testing"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-11",
+    "title": "Write a bounded pilot protocol for state interventions",
+    "body": "# Write a bounded pilot protocol for state interventions\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-11\n**Skills:** Methods/code reading · **Estimate:** 4–6h\n\n## Background\n\nFour-dimensional state exists but causal effects are unverified.\n\n## Scope\n\nSpecify evolving/zero/frozen state comparisons with fixed input, paired noise, cache isolation, budget and failure reporting; no expensive run.\n\n## Acceptance criteria\n\nIdentify current update/reset code; give matched quantities, seed table, stopping rule, exclusions, metrics and uncertainty unit so a reviewer can execute without guessing.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `research`, `documentation`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-12",
+    "title": "Add a synthetic spike-raster plotting example",
+    "body": "# Add a synthetic spike-raster plotting example\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-12\n**Skills:** Python/Pillow · **Estimate:** 4–6h\n\n## Background\n\nrender/brain_raster.py expects real generated artifacts.\n\n## Scope\n\nOptional Pillow example with clearly synthetic spikes; label neuron index/time in ms; save to out/.\n\n## Acceptance criteria\n\nDocumented small fixture runs without full network/proprietary font; empty-spike case works; visible synthetic label and image dimensions.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `visualization`, `documentation`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "visualization",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-13",
+    "title": "Complete one aggregate-statistic provenance record",
+    "body": "# Complete one aggregate-statistic provenance record\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-13\n**Skills:** Research reading · **Estimate:** 2–4h\n\n## Background\n\ndata/stats citations are informal and incomplete.\n\n## Scope\n\nTrace the 139,255-neuron claim to an exact primary table/release using the rights-review record fields; no statistics/license changes.\n\n## Acceptance criteria\n\nPrimary URL, version, table/page, units, extraction rule, date, terms and attribution recorded; unsupported conclusions remain unknown; reviewer can trace the number.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `documentation`, `provenance`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "provenance"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-14",
+    "title": "Audit five public-facing claims against source",
+    "body": "# Audit five public-facing claims against source\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-14\n**Skills:** Bilingual/code reading · **Estimate:** 3–5h\n\n## Background\n\nHistorical SPEC/white paper and implementation disagree.\n\n## Scope\n\nClaim-to-source table for dt, readout window, tie rule, robustness and human authorship; propose corrections while preserving historical files.\n\n## Acceptance criteria\n\nEach has historical wording, code location, correction and verification status; no biological or commercial-rights inference.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `documentation`, `research`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "research"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-15",
+    "title": "Document portable font setup for the typewriter renderer",
+    "body": "# Document portable font setup for the typewriter renderer\n\n**Status:** unpublished draft, unassigned. **Local ID:** GFI-15\n**Skills:** Renderer setup · **Estimate:** 3–5h\n\n## Background\n\nRenderer references Windows fonts not cleared for redistribution.\n\n## Scope\n\nInspect actual font lookup; document Windows/Linux/macOS troubleshooting and user-supplied licensed fonts; no bundled fonts.\n\n## Acceptance criteria\n\nDistinguish supported options from proposed work; include actual supported invocation and failure symptoms; cite official terms if recommending a font; no invented CLI flags.\n\n## Boundaries and handoff\n\nNo full-scale experiments, model redesign, license changes or generated-media upload. Include verification commands, observed output and limitations in the PR. Maintainer confirms scope and assignment before work; no other starter issue is a prerequisite.\n\n## Suggested labels\n\n`good first issue`, `help wanted`, `visualization`, `documentation`\n",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "visualization",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  }
+]

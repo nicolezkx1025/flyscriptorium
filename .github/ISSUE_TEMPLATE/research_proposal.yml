@@ -1,0 +1,29 @@
+name: Research or experiment proposal
+description: Propose a controlled experiment or model change
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question / hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline and control groups
+      description: State what is held constant and what changes.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and analysis plan
+    validations:
+      required: true
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: Seeds, configuration, compute requirements
+    validations:
+      required: true

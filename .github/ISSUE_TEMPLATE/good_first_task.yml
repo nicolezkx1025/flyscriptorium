@@ -1,0 +1,32 @@
+name: Bounded starter task
+description: Propose a small contribution for maintainer triage
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: Background and source entry point
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and verification command
+    validations:
+      required: true
+  - type: input
+    id: skills
+    attributes:
+      label: Skills and estimated effort
+  - type: checkboxes
+    id: assignment
+    attributes:
+      label: Assignment
+      options:
+        - label: I understand a maintainer confirms scope and assignment before work begins.
+          required: true

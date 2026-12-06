@@ -1,0 +1,182 @@
+[
+  {
+    "local_id": "GFI-01",
+    "title": "测试确定性哈希编码的文本边界",
+    "body": "# 测试确定性哈希编码的文本边界\n\n**状态：未发布、未分配。编号：GFI-01；预计：2–4h**\n\n## 背景\n\nencode缺少直接契约测试。\n\n## 范围\n\n覆盖空串、英文、中文、固定维度/盐的可重复性、有限值与形状范围、同串相似度。\n\n## 验收标准\n\n无需网络；固定输入数组一致；覆盖盐变化；同串相似度在声明容差内接近1；不声称语义区分。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `core`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-02",
+    "title": "用一条命令校验六章DAG",
+    "body": "# 用一条命令校验六章DAG\n\n**状态：未发布、未分配。编号：GFI-02；预计：2–4h**\n\n## 背景\n\n现有校验器一次一章。\n\n## 范围\n\n遍历ch01–06并校验章节号；报告全部失败且返回非零退出码。\n\n## 验收标准\n\n当前六章通过；临时坏图失败；不改原小说字节。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `documentation`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-03",
+    "title": "测试事件顺序与章节边界",
+    "body": "# 测试事件顺序与章节边界\n\n**状态：未发布、未分配。编号：GFI-03；预计：3–5h**\n\n## 背景\n\nbook事件生成缺少专门不变量测试。\n\n## 范围\n\n使用匹配现接口的微型合成结果，验证时间不减、事件类型及换章。\n\n## 验收标准\n\n无需小说摘录/网络/FFmpeg；覆盖空文本和换行翻页边界；注明时间单位。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `core`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-04",
+    "title": "覆盖损坏网络存储输入",
+    "body": "# 覆盖损坏网络存储输入\n\n**状态：未发布、未分配。编号：GFI-04；预计：2–4h**\n\n## 背景\n\nsave/load只有基础往返覆盖。\n\n## 范围\n\n测试NPZ缺字段、神经元数组长度不一致、非有限权重，修改前先描述现有报错。\n\n## 验收标准\n\n坏夹具可预测失败；微型有效往返通过；不启用pickle或大数据。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `core`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-05",
+    "title": "测试构建器分配内存前的参数校验",
+    "body": "# 测试构建器分配内存前的参数校验\n\n**状态：未发布、未分配。编号：GFI-05；预计：2–4h**\n\n## 背景\n\nbuild检查最小群体、正边数和within。\n\n## 范围\n\n覆盖n过小、边数零/负、within越界；安排参数使每条检查可达。\n\n## 验收标准\n\n大分配前ValueError给上下文；最小规模从配置推导；不构建默认网络。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `core`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "core"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-06",
+    "title": "无仿真测试CLI帮助和错误参数",
+    "body": "# 无仿真测试CLI帮助和错误参数\n\n**状态：未发布、未分配。编号：GFI-06；预计：2–3h**\n\n## 背景\n\ncli含全局seed与三个命令。\n\n## 范围\n\n测试帮助、缺命令、坏seed，文档示例seed放子命令前。\n\n## 验收标准\n\n捕获预期退出码和消息；不产生缓存/out或网络；合法语法不变。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `testing`, `cli`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "testing",
+      "cli"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-07",
+    "title": "定义运行清单和合成示例",
+    "body": "# 定义运行清单和合成示例\n\n**状态：未发布、未分配。编号：GFI-07；预计：3–5h**\n\n## 背景\n\n缺完整可移植运行清单。\n\n## 范围\n\n在docs/schemas加JSON模式及示例，含源码版本、独立网络/噪声种子、配置、依赖、硬件、缓存/产物哈希；不改CLI。\n\n## 验收标准\n\n示例经文档命令验证；模式版本/种子角色明确；未知显式表示；无真实用户名或小说。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `reproducibility`, `documentation`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "reproducibility",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-08",
+    "title": "说明固定缓存与种子行为",
+    "body": "# 说明固定缓存与种子行为\n\n**状态：未发布、未分配。编号：GFI-08；预计：2–4h**\n\n## 背景\n\nload_or_build固定路径，info可能构建。\n\n## 范围\n\n追踪缓存命中/缺失，记录两种种子的隔离方案。\n\n## 验收标准\n\n说明哪个种子控制缓存拓扑、元数据检查和只归档生成缓存的方法；不保证CLI seed必重建。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `documentation`, `reproducibility`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "reproducibility"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-09",
+    "title": "实现决策差值和熵的独立分析函数",
+    "body": "# 实现决策差值和熵的独立分析函数\n\n**状态：未发布、未分配。编号：GFI-09；预计：3–6h**\n\n## 背景\n\n大实验前须定义指标。\n\n## 范围\n\n用合成数组计算归一化前两名差值和经验选择熵bit，定义平手/零规则。\n\n## 验收标准\n\n覆盖一致/均匀、平手、全零、负数/非法输入；注明单位和未定义项；不改变决策引擎。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `research`, `analysis`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "analysis"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-10",
+    "title": "创建二/三候选的置换安排",
+    "body": "# 创建二/三候选的置换安排\n\n**状态：未发布、未分配。编号：GFI-10；预计：3–5h**\n\n## 背景\n\n偏差实验需保留候选身份。\n\n## 范围\n\n独立生成所有置换及赢家逆映射，不接仿真器。\n\n## 验收标准\n\n恰好2/6种唯一置换；所有赢家身份往返映射一致；非法数量明确失败；不宣称完成偏差实验。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `research`, `testing`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "testing"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-11",
+    "title": "制定有预算的状态干预先导协议",
+    "body": "# 制定有预算的状态干预先导协议\n\n**状态：未发布、未分配。编号：GFI-11；预计：4–6h**\n\n## 背景\n\n四维状态存在但因果作用未证。\n\n## 范围\n\n固定输入和配对噪声比较演化/清零/冻结，说明缓存、预算、失败报告；不跑昂贵试验。\n\n## 验收标准\n\n定位更新/重置代码；匹配变量、种子表、停止规则、排除、指标及不确定性单位齐全，审查者无需猜测。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `research`, `documentation`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "research",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-12",
+    "title": "增加合成脉冲光栅图示例",
+    "body": "# 增加合成脉冲光栅图示例\n\n**状态：未发布、未分配。编号：GFI-12；预计：4–6h**\n\n## 背景\n\nbrain_raster依赖真实产物。\n\n## 范围\n\n可选Pillow脚本使用显式合成脉冲，标神经元序号和毫秒，写out。\n\n## 验收标准\n\n小夹具无需大网络或专有字体；空脉冲可运行；图上可见合成标识，记录尺寸和命令。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `visualization`, `documentation`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "visualization",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-13",
+    "title": "补齐一条统计量来源记录",
+    "body": "# 补齐一条统计量来源记录\n\n**状态：未发布、未分配。编号：GFI-13；预计：2–4h**\n\n## 背景\n\ndata/stats引用不全。\n\n## 范围\n\n把139255神经元追溯至精确原表/版本，使用权利审查字段；不改统计或许可。\n\n## 验收标准\n\n记录原始URL、版本、表页、单位、提取规则、日期、条款和署名；不支持结论仍未知。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `documentation`, `provenance`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "provenance"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-14",
+    "title": "对照源码审查五项公开主张",
+    "body": "# 对照源码审查五项公开主张\n\n**状态：未发布、未分配。编号：GFI-14；预计：3–5h**\n\n## 背景\n\n历史SPEC/白皮书与实现不一。\n\n## 范围\n\n制作dt、读出窗、平手、鲁棒性、人类作者五项对照，保留历史原件。\n\n## 验收标准\n\n各项含历史表述、代码位置、修订建议和核验状态；不新增生物或商用许可推断。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `documentation`, `research`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "documentation",
+      "research"
+    ],
+    "status": "draft_not_created"
+  },
+  {
+    "local_id": "GFI-15",
+    "title": "说明打字机跨平台字体配置",
+    "body": "# 说明打字机跨平台字体配置\n\n**状态：未发布、未分配。编号：GFI-15；预计：3–5h**\n\n## 背景\n\nWindows字体未获准随包分发。\n\n## 范围\n\n检查真实字体查找，写三平台排障和用户自备合法字体说明，不附字体。\n\n## 验收标准\n\n区分支持选项与计划；含实际支持命令和失败症状；推荐字体则引官方条款；不虚构CLI参数。\n\n## 边界与交接\n\n不做大实验、模型重设计、许可变更或生成媒体上传。PR附验证命令、结果和局限；维护者先确认范围和认领，无其他新手任务前置依赖。技能领域与英文版一致。\n\n## 标签建议\n\n`good first issue`, `help wanted`, `visualization`, `documentation`",
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "visualization",
+      "documentation"
+    ],
+    "status": "draft_not_created"
+  }
+]

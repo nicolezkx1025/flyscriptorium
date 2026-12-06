@@ -1,0 +1,32 @@
+name: 范围明确的新手任务
+description: 提出供维护者分配的小任务
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景与源码入口
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 范围与排除项
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准与验证命令
+    validations:
+      required: true
+  - type: input
+    id: skills
+    attributes:
+      label: 技能与预计时间
+  - type: checkboxes
+    id: assignment
+    attributes:
+      label: 分配
+      options:
+        - label: 我理解开工前须由维护者确认范围与分配。
+          required: true

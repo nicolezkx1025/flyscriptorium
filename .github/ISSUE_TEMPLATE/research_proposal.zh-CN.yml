@@ -1,0 +1,29 @@
+name: 研究与实验提案
+description: 提出对照实验或模型修改
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 研究问题或假设
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: 基线与对照组
+      description: 说明固定量和变化量。
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: 指标与分析计划
+    validations:
+      required: true
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: 种子、配置和算力要求
+    validations:
+      required: true
