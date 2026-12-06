@@ -25,10 +25,16 @@ Paired pages link to each other at the top. Issue forms offer English/Chinese ch
 
 This is a **public bilingual documentation and collaboration preview** for reviewing the repository presentation. Runnable source, original fiction, third-party statistics and large media have not been imported. Usage instructions describe the complete engineering package, not a runnable checkout of this documentation repository. Historical local test results are dated 2026-12-02, not CI results for this repository.
 
-乘风书阁 is the Chinese display name; flyscriptorium remains the repository identifier, and 蝇书 remains the original artwork/engineering name.
+乘风书阁 is the Chinese display name; flyscriptorium remains the repository identifier, and 微光成书 (A Book from Glimmers) is the artwork title.
 
 ## Scientific and creative scope
 
 The network is a statistical surrogate, not a measured connectome. Hash patterns do not demonstrate semantic understanding. Humans wrote the sentences; the network selects predefined branches. No live animals are used. Fixed-seed repeatability does not establish cross-seed robustness. Background-network contribution, candidate-position bias and state effects require controls.
 
 Code and creative-content rights are reviewed separately. This preview does not impose MIT/commercial permission on fiction, third-party data or all documentation. Creative redistribution rights must be confirmed before importing the complete engineering package; see the rights review.
+
+## Name / 名称
+
+**乘风书阁 · FLYSCRIPTORIUM** — 一间飞翔的缮写室。 / A flying scriptorium.
+
+**微光成书 · A Book from Glimmers** — 人写好句子，神经动力学选择路径，机械渲染留下痕迹。 / Human-authored words, paths selected by neural dynamics, traces rendered mechanically.

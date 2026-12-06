@@ -31,3 +31,7 @@ Windows/Python3.14、NumPy2.5.5、pytest9.2.0：源码根目录pytest为7通过8
 此前已确认账号nicolezkx1025，用户授权私有flyscriptorium审阅库。连接器无建库接口，先前浏览器访问曾被权限检查拒绝，无线上写入。2026-12-06再次读取目标返回404，可能不存在或连接不可访问，不能声称仓库已创建。公开前解决创意许可、来源和私密联系渠道；现有仓库先比较内容再建审阅分支，不能覆盖或强推。
 
 本轮创建页面再次被已保存的浏览器权限设置拒绝。没有绕过，也没有创建、提交或推送；尚不能验证私有状态与协作者。
+
+## Naming revision / 作品命名更新 — 2026-12-06
+
+The artwork title is now 微光成书 (A Book from Glimmers); 乘风书阁 remains the project display name. Copies of historical text use the updated title; original archives retain the original wording and artifact names. In the separate, unpublished engineering candidate, naming literals and generated manuscript paths were updated consistently in CLI, rendering, service and tests. No network or decision parameters changed. Local core checks: 7 passed, 8 skipped; Python compilation passed. Full bridge integration was not rerun. / 当前作品名为“微光成书”，项目名为“乘风书阁”。历史文本副本中的名称已按授权统一；原始归档的用词和产物名未改。未公开的工程候选同步更新CLI、渲染、服务与测试中的名称及书稿路径；未改网络或决策参数。基础测试7通过8跳过，编译通过，未重跑完整桥接集成。
