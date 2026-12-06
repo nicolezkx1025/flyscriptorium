@@ -1,0 +1,62 @@
+{
+  "title_zh": "在阈值之前",
+  "title_en": "Before the Threshold",
+  "disclosure": "AI-prewritten candidates; neural dynamics selects paths; literary metaphor, not neuron consciousness or measured biology. English is a translation of the selected Chinese candidates, not an independent neural run.",
+  "opening_zh": "凌晨两点，记录员把“它想说什么”从实验笔记里划掉，改成“这一次，哪些单元发放了”。窗外还有一盏灯亮着，屏幕里没有夜晚。那里只有初始状态、输入与一步一步推进的时间。",
+  "opening_en": "At two in the morning, the recorder crossed out “What does it want to say?” and wrote “Which units spiked this time?” A light remained on outside the window. There was no night inside the screen: only initial states, input and time advancing one step at a time.",
+  "ending_zh": "天快亮时，他在成书页脚添了一行小字：句子早已存在；这条路，刚刚发生。",
+  "ending_en": "Near dawn he added a small line beneath the page: the sentences had already existed; this path had just happened.",
+  "stages": [
+    [
+      {
+        "key": "a",
+        "text": "黑暗不是一个房间，而是一列尚未改变的数。没有窗，也没有人在里面等待。最初的到来只是一小股电流：它没有名字，没有方向，更不知道纸上将出现什么。我把它记在这一毫秒。下一毫秒，漏失已经开始。远处仍有电流赶来，像有人反复敲一扇从未见过的门。门并不听见；它只是离阈值更近了一点。",
+        "translation_en": "Darkness was not a room but a column of numbers not yet changed. There was no window, no one waiting inside. The first arrival was only a little current, without a name, direction or knowledge of what the paper would say. I recorded it in this millisecond. By the next, some had leaked away. More current arrived, like repeated knocks on an unseen door. The door heard nothing; it was simply closer to threshold."
+      },
+      {
+        "key": "b",
+        "text": "我曾以为信号必须携带一句话。后来我看见输入：一段文字化成排列的电流，意义没有随它进来。那扇被推开的门、门外的风，在这里都只是不同位置上的强弱。谁也没有读到风。我仍能读到它，因为我是站在记录之外的人。这是两种世界第一次相遇的地方，也是它们不能冒充彼此的地方。",
+        "translation_en": "I once thought a signal had to carry a sentence. Then I saw the input: text became a pattern of current, without bringing its meaning along. A door opening and the wind beyond it were only different strengths at different locations. No unit read the wind. I could still read it, because I stood outside the record. Here two worlds met, and here they could not impersonate each other."
+      },
+      {
+        "key": "c",
+        "text": "第一笔记录没有声音。电位升起一点，又退回一点；如果此后不再有输入，它会继续向静息处靠近。没有遗憾发生，也没有谁坚持不肯熄灭。我却在屏幕前停了一会儿：人把等待叫作一种心情，方程只把它写成随时间改变的状态。两者都经过时间，却不是同一件事。",
+        "translation_en": "The first entry made no sound. Potential rose a little and fell back. Without further input it would move toward rest. There was no regret, no refusal to fade. Yet I paused before the screen: people call waiting a feeling; the equation describes a state changing with time. Both pass through time, but they are not the same thing."
+      }
+    ],
+    [
+      {
+        "key": "a",
+        "text": "越过阈值的瞬间，记录里添了一个点。它没有庆祝，也没有宣布自己理解了什么。数值被重置，不应期开始；那次发放给下游的影响仍在衰减，另一处却可能因此更接近自己的阈值。传递没有带走一个念头。它改变了后来者能不能发放，以及什么时候发放。点与点之间，因果比语言先抵达。",
+        "translation_en": "A point appeared in the record at threshold crossing. It did not celebrate or announce understanding. The value reset and a refractory interval began. Its downstream influence was already decaying, yet elsewhere it might bring another unit closer to threshold. No thought had travelled. What changed was whether, and when, another unit could spike. Between the points, causation arrived before language."
+      },
+      {
+        "key": "b",
+        "text": "有些到来使下一次发放更近，有些使它更远。那不是鼓励与敌意。我看见一组活动增强，人工接入的抑制回路随之压向别的组；仿佛几条河在争一条出口，实际流过的却是数组中的电流。最响的一组没有掌握真理。它只在这套权重、这次输入和这条噪声流里，得到暂时的优势。",
+        "translation_en": "Some arrivals brought the next spike closer; others pushed it away. This was neither encouragement nor hostility. As one group grew active, the designed inhibitory circuit pressed on the others. It resembled rivers competing for an outlet, though what flowed was current in arrays. The loudest group possessed no truth: only a temporary advantage under these weights, this input and this noise stream."
+      },
+      {
+        "key": "c",
+        "text": "光栅上渐渐有了密集的竖痕。我差一点把它们叫作意见，随后删掉了这个词。读出组只是在指定的时间窗里被计数；多一个点就多一票，并不多一分理解。纸面上将留下一个选择，屏幕上留下它的代价：许多发放，许多未发生的发放，以及没有被保存为句子的可能。",
+        "translation_en": "Dense marks gathered on the raster. I nearly called them opinions, then deleted the word. The readout groups were simply counted inside a specified window. One extra point meant another vote, not another degree of understanding. The paper would retain a choice; the screen its cost: spikes, spikes that never happened, and possibilities that would not survive as sentences."
+      }
+    ],
+    [
+      {
+        "key": "a",
+        "text": "计数窗合上时，没有一个单元知道自己参与了一本书。程序把较多的发放映射到一个候选，把另外两段文字留在文件里。我仍可以打开它们：它们没有消失，只是这一次没有被印出来。机器随后抬起字锤。电流没有变成词；两者之间有一张人和程序共同搭起的映射表。真正令人不安的，是这样有限的选择，也足以让下一页不同。",
+        "translation_en": "When the counting window closed, no unit knew it had participated in a book. The program mapped the stronger readout to a candidate and left the other two passages in a file. I could still open them: they had not disappeared, merely gone unprinted this time. The typebar rose. Current had not become a word; a mapping built by people and software stood between them. The unsettling part was that so limited a choice could still change the next page."
+      },
+      {
+        "key": "b",
+        "text": "下一次输入到来之前，程序保留了一个缓慢更新的四维状态。我们给它取过像情绪一样的名字，但名字不使它拥有情绪。它会轻微改变后续的驱动，至于这种改变是否重要，还得靠清零、冻结和重复试验来回答。我不替实验补上结局。今晚的纸只记录今晚走过的路。",
+        "translation_en": "Before the next input, the program retained a slowly updated four-dimensional state. We had given its components emotion-like names, but names do not create emotion. It could alter subsequent drive; whether that mattered required resets, freezing and repeated trials. I would not supply the experiment with an ending. Tonight's paper recorded only tonight's path."
+      },
+      {
+        "key": "c",
+        "text": "最后我保存种子、计数和版本号，再合上界面。重新运行可以让这条路再次出现，换一条噪声流却未必如此。那不是一颗心改变了主意，而是我们终于愿意保留条件。字锤落下，纸张向前挪了一格。故事在人的语言里继续，网络留给它的，是一次有据可查的分岔。",
+        "translation_en": "Finally I saved the seed, counts and revision, then closed the window. A rerun could recover this path; a different noise stream might not. No heart had changed its mind. We had simply learned to retain the conditions. The typebar struck and the paper moved one space. The story continued in human-readable language; the network had left it an auditable fork."
+      }
+    ]
+  ]
+}

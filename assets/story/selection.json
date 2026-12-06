@@ -1,0 +1,101 @@
+{
+  "disclosure": "AI-prewritten candidates; neural dynamics selects paths; literary metaphor, not neuron consciousness or measured biology. English is a translation of the selected Chinese candidates, not an independent neural run.",
+  "seed": 20261126,
+  "neurons": 139255,
+  "background_edges": 15091983,
+  "structured_edges": 33408,
+  "not_a_real_connectome": true,
+  "network_meta": {
+    "seed": 20261126,
+    "n": 139255,
+    "edges": 15091983,
+    "within_module_fraction": 0.42,
+    "mean_in_degree": 108.37659689059639,
+    "inhibitory_fraction": 0.38000071810706976,
+    "stats_source": "data/stats/flywire_v783.json",
+    "populations": {
+      "sensory": 1024,
+      "local": 30000,
+      "kc": 2300,
+      "mbon": 68,
+      "dan": 260,
+      "dn": 1300,
+      "motor": 1024,
+      "background": 103279
+    },
+    "built_by": "fly.network.build",
+    "not_a_real_connectome": true
+  },
+  "network_sha256": "ebcd4097bfd2a79d3b34a2e0583ffeb68dd79eb7b826ce366b787cefeb014603",
+  "candidates_sha256": "de22ce845e9067ab067d0edec5f47aa4a71fbc652086a23ba598b164baf4f714",
+  "network_source": "local generated statistical surrogate",
+  "rows": [
+    {
+      "stage": 0,
+      "winner": "b",
+      "counts": [
+        7,
+        343,
+        2
+      ],
+      "rates_hz": [
+        2.1875,
+        107.1875,
+        0.625
+      ],
+      "mood": [
+        0.012549566105008125,
+        0.015181394293904305,
+        0.000578426057472825,
+        0.0004714262031484395
+      ],
+      "spikes": 119486
+    },
+    {
+      "stage": 1,
+      "winner": "c",
+      "counts": [
+        2,
+        1,
+        427
+      ],
+      "rates_hz": [
+        0.625,
+        0.3125,
+        133.4375
+      ],
+      "mood": [
+        0.026822496205568314,
+        0.020678121596574783,
+        0.017521413043141365,
+        0.007970226928591728
+      ],
+      "spikes": 121784
+    },
+    {
+      "stage": 2,
+      "winner": "c",
+      "counts": [
+        0,
+        10,
+        80
+      ],
+      "rates_hz": [
+        0.0,
+        3.125,
+        25.0
+      ],
+      "mood": [
+        0.0403987318277359,
+        0.02829977497458458,
+        0.0150075638666749,
+        0.01959962025284767
+      ],
+      "spikes": 125412
+    }
+  ],
+  "source_revision": "e2ac3fa7e0762dd3ee8b685ced54229cb291fe7b",
+  "source_dirty": true,
+  "candidates_canonical_utf8_lf_sha256": "1b8a1d9f927ba2609cb0be50ca81f5d51fc9fecb2b4c2d129715153dfb4ef61d",
+  "hash_note": "candidates_sha256 records original file bytes; canonical hash normalizes text line endings to LF"
+}

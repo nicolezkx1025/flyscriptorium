@@ -12,6 +12,30 @@
 
 This uses the existing typewriter renderer with newly created synthetic text, not the unpublished novel. It is an accelerated sampled preview; neural events come from the toy simulation, not biological recordings.
 
+## Come turn a glimmer into the next page
+
+> **Arrive curious. Leave one small discovery that somebody else can reproduce.**
+> Give spikes a new visual language, test whose choice is favored, or make a mechanical typewriter feel like your imagined scriptorium. Code, papers, pictures and storytelling all have a place here.
+> You need neither belief in the model nor an expert title. Pick a small question, run it, and bring back the surprise, the failure and the beautiful result. Rigorous disagreement and evidence-backed imagination are both welcome.
+
+## Read a short chapter: Before the Threshold
+
+**Disclosure: AI prewrote the passages; the original statistical-surrogate spiking network actually selected this path. This is a literary demonstration, not fly neurons composing language or evidence of neuronal consciousness.**
+
+At two in the morning, the recorder crossed out “What does it want to say?” and wrote “Which units spiked this time?” A light remained on outside the window. There was no night inside the screen: only initial states, input and time advancing one step at a time.
+
+I once thought a signal had to carry a sentence. Then I saw the input: text became a pattern of current, without bringing its meaning along. A door opening and the wind beyond it were only different strengths at different locations. No unit read the wind. I could still read it, because I stood outside the record. Here two worlds met, and here they could not impersonate each other.
+
+Dense marks gathered on the raster. I nearly called them opinions, then deleted the word. The readout groups were simply counted inside a specified window. One extra point meant another vote, not another degree of understanding. The paper would retain a choice; the screen its cost: spikes, spikes that never happened, and possibilities that would not survive as sentences.
+
+Finally I saved the seed, counts and revision, then closed the window. A rerun could recover this path; a different noise stream might not. No heart had changed its mind. We had simply learned to retain the conditions. The typebar struck and the paper moved one space. The story continued in human-readable language; the network had left it an auditable fork.
+
+Near dawn he added a small line beneath the page: the sentences had already existed; this path had just happened.
+
+![Recorded branch counts](assets/story/selection.png)
+
+[Inspect candidates, counts and replay limits](docs/STORY_SHOWCASE.md)
+
 ## Run the starter
 
 ```bash
@@ -57,3 +81,5 @@ The initiator defines this as AI-driven development. ChatGPT/Codex materially co
 Core starter code and the mechanical renderer are included. The original novel, third-party biological datasets, large film/audio and full-artwork resources remain excluded. Legacy fly.cli requires those resources and points to quickstart when absent. LIF simulation is not a measured connectome or a live-animal experiment.
 
 The existing code [MIT file](LICENSE) is preserved; see [license scope](LICENSE_SCOPE.md). No new commercial license is imposed on unpublished fiction, third-party data or all historical docs. Public files may be cloned/forked; later privatization cannot recall copies already obtained. Data and results may be wrong: use reproducible checks and review rather than AI authorship as evidence of correctness.
+
+[Enable real GitHub agent participation](docs/GITHUB_AGENTS.md)
